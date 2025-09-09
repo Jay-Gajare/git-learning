@@ -3,3 +3,5 @@ I am Fixes File..
 Added to the Git Practice File
 Located in one..
 Fixes another bug
+
+fixed the bug from pinkmode file..
